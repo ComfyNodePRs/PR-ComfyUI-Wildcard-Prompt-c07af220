@@ -1,0 +1,12 @@
+[project]
+name = "comfyui-wildcard-prompt"
+description = "A ComfyUI node that resolves __wildcard__ tokens in prompt strings from text files."
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.comfy]
+PublisherId = "vasyl"
+DisplayName = "ComfyUI Wildcard Prompt"
+Icon = ""

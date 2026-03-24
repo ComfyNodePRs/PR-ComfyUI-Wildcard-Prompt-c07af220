@@ -1,0 +1,8 @@
+__init__.py
+wildcard_prompt.py
+README.md
+LICENSE
+pyproject.toml
+requirements.txt
+docs/PLAN.md
+docs/PUBLISHING.md
